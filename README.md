@@ -2,7 +2,8 @@
 This project analyzes the 2021 UK road accident data to identify high-risk areas, temporal trends, and infrastructure hazards. The goal is to provide actionable insights into where and why casualties occur.
 
 ## The Dashboard
-<img width="1281" height="717" alt="Screenshot 2026-04-25 121816" src="https://github.com/user-attachments/assets/587b5d0c-6534-4d42-b957-05087590827a" />
+<<img width="1285" height="730" alt="Screenshot 2026-04-25 162615" src="https://github.com/user-attachments/assets/2447e28f-74aa-4883-9819-98f46b571efd" />
+
 
 
 ## Key Insights
